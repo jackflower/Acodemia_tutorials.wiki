@@ -32,3 +32,9 @@ func _on_Elixir_body_entered( body ):
 	#queue_free()
 pass
 ```
+
+Example
+
+```c++
+#include <iostream>
+```
