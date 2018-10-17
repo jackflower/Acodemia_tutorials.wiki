@@ -10,7 +10,9 @@ Do projektu została dodana nowa, pusta scena. Uzupełnimy scenę o węzły, kt�
 
 ![Dodawanie węzła to sceny](https://github.com/jackflower/Acodemia_tutorials/blob/master/graphics/graphics_009.png)
 
-Na liście, w wyświetlonym oknie widać wszystkie węzły. Są one pogrupowane zgodnie z ich przeznaczeniem. Widzimy ich typy oraz reprezentujące je ikony. **Godot Engine** posiada szereg gotowych rozwiązań. Każdy typ węzła ma inne przeznaczenie. Dodaj do sceny wymienione poniżej węzły. Dla ułatwienia przedstawiono ich graficzną reprezentację. Musisz odszukać na liście gotowych typów, te węzły które chcesz dodać do sceny. Najprościej wpisać w okno nazwę, wystarczy też początkowe litery, a lista automatycznie znajdzie węzeł, który chcemy dodać.
+Na liście, w wyświetlonym oknie widać wszystkie węzły. Są one pogrupowane zgodnie z ich przeznaczeniem. Widzimy ich typy oraz reprezentujące je ikony. **Godot Engine** posiada szereg gotowych rozwiązań. Każdy typ węzła ma inne przeznaczenie. Dodaj do sceny wymienione poniżej węzły. Dla ułatwienia przedstawiono ich graficzną reprezentację. Musisz odszukać na liście gotowych typów, te węzły które chcesz dodać do sceny. Najprościej wpisać w poje _Szukaj_ nazwę, lub jej początkowe litery, a lista automatycznie znajdzie węzeł, który chcemy dodać.
+
+![Dodawanie węzła](https://github.com/jackflower/Acodemia_tutorials/blob/master/graphics/graphics_016.png)
 
 1. dodaj do sceny węzeł główny typu **Area2D**,
 
@@ -31,7 +33,7 @@ Tak powinna wyglądać prawidłowo zaprojektowana scena:
 
 Sceny posiadają określoną strukturę. Mówimy, że scena ma węzeł główny, od którego odchodzą węzły potomne. Taka struktura w informatyce nosi nazwę drzewa. Wyobraź sobie drzewo odwrócone do góry nogami, które posiada główny korzeń, od którego wyrastają gałęzie.
 ***
-Docelowo, na dalszym etapie nauki programowania w środowisku Godot Enginie, będziemy posługiwali się zapisem uproszczonym. Naszą scenę **Elixir** zapisalibyśmy następująco:
+Docelowo, na dalszym etapie nauki programowania w środowisku **Godot Enginie**, będziemy posługiwali się zapisem uproszczonym. Naszą scenę **Elixir** zapisalibyśmy następująco:
 
 Area2D (named Elixir)
 * CollisionPolygon2D
