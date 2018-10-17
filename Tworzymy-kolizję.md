@@ -26,4 +26,4 @@ Poniżej zrzut ekranowy, na którym został zaznaczony przykładowy obszar koliz
 
 Na zajęciach **Acodemii** nauczymy się precyzyjnie zaznaczać kolizje.
 
-Jeśli poprawnie utworzysz kolizję - **zapisz scenę**. Pamiętaj, że każdą czynność możesz powtarzać. W miarę upływu czasu będziesz miał większe doświadczenie i to, co na początku wydaje Ci się trudne, po czasie uznasz za proste.
+Jeśli poprawnie utworzysz kolizję - **zapisz scenę**. Pamiętaj, że każdą czynność możesz powtarzać. W miarę upływu czasu będziesz miał większe doświadczenie i to, co na początku wydaje Ci się trudne, po czasie uznasz za opanowane i proste.
