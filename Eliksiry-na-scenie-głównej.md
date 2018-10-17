@@ -1,7 +1,7 @@
 ### Rozmieszczamy eliksiry na scenie głównej
 
 Tworzenie scen ma jakiś cel. Naszym celem było utworzenie sceny **Elixir**. Dzięki naszej pracy mamy gotową scenę, którą możemy wielokrotnie wykorzystywać.
-Przejdź do sceny głównej, której na pierwszych zajęciach _Acodemii_ nadaliśmy nazwę **main**.
+Przejdź do sceny głównej, tej której na pierwszych zajęciach _Acodemii_ nadaliśmy nazwę **main**.
 
 ![Scena main](https://github.com/jackflower/Acodemia_tutorials/blob/master/graphics/graphics_012.png)
 
@@ -18,5 +18,6 @@ Na scenie **main** możemy umieszczać dowolną ilość ampułek z eliksirem (in
 * duplikując wybierając tę opcję z menu kontekstowego (prawy przycisk myszy na węźle sceny), który chcemy zduplikować.
 
 ### Efekt naszej pracy
+Sprawdź, czy możesz poruszać postacią Gracza. Graczem poruszamy się za pomocą strzałek na klawiaturze.
 
 ![Game](https://github.com/jackflower/Acodemia_tutorials/blob/master/graphics/graphics_015.png)
