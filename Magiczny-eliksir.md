@@ -1,8 +1,8 @@
 ### Magiczny eliksir
-1. uruchom Godot Engine,
-2. wybierz opcję **Importuj** i przejdź do lokalizacji, w której zapisany jest Twój projekt,
-wczytaj swój projekt,
-3. z menu Scena wybierz Nowa scena.
+1. Uruchom Godot Engine
+2. Wybierz opcję **Importuj** i przejdź do lokalizacji, w której zapisany jest Twój projekt,
+wczytaj swój projekt
+3. Z menu _Scena_ wybierz _Nowa scena_.
 
 ![Zrzut ekranu](https://github.com/jackflower/Acodemia_tutorials/blob/master/graphics/graphics_002.png)
 
@@ -10,7 +10,7 @@ Do projektu została dodana nowa, pusta scena. Uzupełnimy scenę o węzły, kt�
 
 ![Dodawanie węzła to sceny](https://github.com/jackflower/Acodemia_tutorials/blob/master/graphics/graphics_009.png)
 
-Na liście, w wyświetlonym oknie widać wszystkie węzły. Są one pogrupowane zgodnie z ich przeznaczeniem. Widzimy ich typy oraz reprezentujące je ikony. Godot Engine posiada szereg gotowych rozwiązań. Każdy typ węzła ma inne przeznaczenie. Dodaj do sceny wymienione poniżej węzły. Dla ułatwienia przedstawiono ich graficzną reprezentację.
+Na liście, w wyświetlonym oknie widać wszystkie węzły. Są one pogrupowane zgodnie z ich przeznaczeniem. Widzimy ich typy oraz reprezentujące je ikony. **Godot Engine** posiada szereg gotowych rozwiązań. Każdy typ węzła ma inne przeznaczenie. Dodaj do sceny wymienione poniżej węzły. Dla ułatwienia przedstawiono ich graficzną reprezentację. Musisz odszukać na liście gotowych typów, te węzły które chcesz dodać do sceny. Najprościej wpisać w okno nazwę, wystarczy też początkowe litery, a lista automatycznie znajdzie węzeł, który chcemy dodać.
 
 1. dodaj do sceny węzeł główny typu **Area2D**,
 
