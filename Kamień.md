@@ -27,7 +27,14 @@ Sposób budowania i konfiguracji sceny **Kamień** przedstawiony jest w kolejnyc
 
 3. Dodajemy węzeł główny - **StaticBody2D** wybierając znak **+**
 
-![Dodajemy węzeł główny sceny ](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_003.png)
+![Dodajemy węzeł główny sceny](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_003.png)
+
+4. W oknie, które się pojawi musimy wybrać węzeł **StaticBody2D**. Najprościej w polu **_Szukaj_**: wpisać początkowe frazy słowa "_**StaticBody2D**_" - wyszukiwarka znajdzie interesujący nas węzeł.
+
+![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_004.png)
+
+5. Zaznaczmy węzeł StaticBody2D i wybieramy _**Utwórz**_.
+
 
 
 
