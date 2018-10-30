@@ -9,6 +9,8 @@ Na scenie nasz kamień będzie wyglądał tak, jak poniżej.
 Strukturę sceny opisuje poniższa struktura
 * StaticBody2D (named Stone)
    * Sprite
-   * CollisionShape2D
+   * CollisionPolygon2D
 
+Warto na tym etapie projektu zaznaczyć, że projektant gry - programista sam decyduje jaki rodzaj kolizji ma posiadać obiekt (kamień). Nasz kamień posiada nieregularny kształt. Warto zatem zdefiniować dla takiego kształtu kolizję, która składa się z połączonych liniami punktów. Im jest ich więcej tym kolizja jest dokładniejsza. Należy jednak pamiętać, że ich ilość to w konsekwencji więcej operacji, którą wykonuje procesor.
+Jeśli graficzną reprezentację obiektu (Sprite) można otoczyć (kolizją) figurą zdefiniowaną w Godot Engine (okrąg, prostokąt, inne), warto to zastosować. Idea doboru kolizji to cel jaki chcemy osiągnąć. Pamiętaj, że dokładność to koszt operacji arytmetycznych komputera, na którym będzie uruchamiana nasza gra. Jeśli tworzymy grę, która docelowo może być uruchomiana na urządzeniach mobilnych (telefony, tablety) - grafika, kolizje oraz pozostałe składowe programu muszą być prawidłowo zbilansowane.
 
