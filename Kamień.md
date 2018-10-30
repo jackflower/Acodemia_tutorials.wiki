@@ -21,9 +21,19 @@ Sposób budowania i konfiguracji sceny **Kamień** przedstawiony jest w kolejnyc
 
 ![Nowa scena](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_001.png)
 
-1. Pojawi się okno nowej sceny, którą będziemy tworzyli. Każda nowa scena na początku jest pusta.
+2. Pojawi się okno nowej sceny, którą będziemy tworzyli. Każda nowa scena na początku jest pusta.
 
-asa
+![Pusta scena](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_002.png)
+
+3. Dodajemy węzeł główny - **StaticBody2D** wybierając znak **+**
+
+![Dodajemy węzeł główny sceny ](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_003.png)
+
+
+
+
+
+ 
 
 
 
