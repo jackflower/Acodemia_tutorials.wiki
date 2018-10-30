@@ -6,7 +6,7 @@ Na scenie nasz kamień będzie wyglądał tak, jak poniżej.
 
 ![Kamień](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/stone.png)
 
-Strukturę sceny opisuje poniższa struktura
+Scenę opisuje poniższa struktura
 * StaticBody2D (named Stone)
    * Sprite
    * CollisionPolygon2D
@@ -33,7 +33,32 @@ Sposób budowania i konfiguracji sceny **Kamień** przedstawiony jest w kolejnyc
 
 ![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_004.png)
 
-5. Zaznaczmy węzeł StaticBody2D i wybieramy _**Utwórz**_.
+5. Zaznaczmy węzeł StaticBody2D i wybieramy _**Utwórz**_. Do sceny, do węzła głównego został dodany węzeł typu **StaticBody2D**.
+
+6. Nasza scena posiada w tej chwili następującą strukturę - posiada węzeł główny.
+
+![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_005.png)
+
+7. Dodamy teraz do węzła głównego sceny węzeł potomny typu **Sprite**. Wybieramy ikonę **+**.
+
+![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_006.png)
+
+8. Wyszukujemy węzeł **Sprite** i wybieramy _**Utwórz**_.
+
+![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_007.png)
+
+9. Do sceny, do jej węzła głównego zostanie dodany _**Sprite**_
+
+![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_008.png)
+
+10. Kolejnym węzłem, który dodamy do sceny (do jej węzła głównego), będzie węzeł odpowiedzialny za kolizję - _**CollisionPolygon2D**_.
+
+![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_009.png)
+
+11. Po wybraniu tego węzła nasza scena powinna posiadać następującą strukturę.
+
+![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_010.png)
+
 
 
 
