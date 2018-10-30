@@ -6,3 +6,9 @@ Na scenie nasz kamień będzie wyglądał tak, jak poniżej.
 
 ![Kamień](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/stone.png)
 
+Strukturę sceny opisuje poniższa struktura
+* StaticBody2D (named Stone)
+   * Sprite
+   * CollisionShape2D
+
+
