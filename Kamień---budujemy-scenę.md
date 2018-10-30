@@ -15,7 +15,7 @@ Warto na tym etapie projektu zaznaczyć, że projektant gry - programista sam de
 Jeśli graficzną reprezentację obiektu (Sprite) można otoczyć (kolizją) figurą zdefiniowaną w Godot Engine (okrąg, prostokąt, inne), warto to zastosować. Idea doboru kolizji to cel jaki chcemy osiągnąć. Pamiętaj, że dokładność to koszt operacji arytmetycznych komputera, na którym będzie uruchamiana nasza gra. Jeśli tworzymy grę, która docelowo może być uruchomiana na urządzeniach mobilnych (telefony, tablety) - grafika, kolizje oraz pozostałe składowe programu muszą być prawidłowo zbilansowane.
 
 # Budujemy scenę
-Sposób budowania i konfiguracji sceny **Kamień** przedstawiony jest w kolejnych krokach postępowania:
+Sposób budowania i konfiguracji sceny **Kamień** przedstawiony jest w kolejnych krokach:
 
 1. Z menu **Scena** wybieramy **Nowa scena**. 
 
