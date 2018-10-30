@@ -10,11 +10,30 @@ Wybieramy ten plik i zatwierdzamy. Okno edycji sceny powinniśmy wyglądać jak 
 
 ![Sprite](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_016.png)
 
-# Kamień - kolizje
+# Kamień - kolizja
 
 Nasza scena posiada węzeł _**CollisionPolygon**_. Należy teraz zdefiniować kolizję. Zauważ, że obok węzła znajduje się ikona z ostrzeżeniem
 
-![Warning](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_017.png).
+![Warning](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_017.png)
 
-Jest to informacja, że kolizja wymaga zdefiniowania. Musimy teraz zaznaczyć węzeł z kolizją _**CollisionPolygon**_ i za pomocą myszy obwieść (otoczyć punktami).
+Jest to informacja, że kolizja wymaga zdefiniowania. Musimy teraz zaznaczyć węzeł z kolizją _**CollisionPolygon**_ i za pomocą myszy obwieść (otoczyć punktami). Klikając myszą dodajemy kolejne punkty wyznaczające obszar kolizji. Istotne aby ostatni punkt połączyć z pierwszym.
+
+### Przykładowe zaznaczenie kolizji
+
+![Kolizja](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_018.png)
+
+Możemy wyłączyć węzeł kolizji za pomocą ikony z "oczkiem"
+
+![Kolizja](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_019.png)
+
+![Kolizja](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_020.png)
+
+Teraz nasza scena w oknie edycji będzie wyglądała jak poniżej.
+
+![Kolizja](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_021.png)
+
+Zapisujemy scenę. Jest gotowa.
+
+
+
 
