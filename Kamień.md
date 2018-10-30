@@ -59,6 +59,12 @@ Sposób budowania i konfiguracji sceny **Kamień** przedstawiony jest w kolejnyc
 
 ![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_010.png)
 
+12. Zmienimy teraz nazwę dla węzła głównego na bardziej intuicyjną. Należy wskazać węzeł _**StaticBody2D**_, a następnie kliknąć na jej nazwie i wpisać nową. W naszym przypadku będzie to _**Stone**_.
+
+![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_011.png)
+
+
+
 
 
 
