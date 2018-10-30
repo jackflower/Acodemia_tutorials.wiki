@@ -14,6 +14,7 @@ Wybieramy ten plik i zatwierdzamy. Okno edycji sceny powinniśmy wyglądać jak 
 
 Nasza scena posiada węzeł _**CollisionPolygon**_. Należy teraz zdefiniować kolizję. Zauważ, że obok węzła znajduje się ikona z ostrzeżeniem
 
-#![Warning](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_017.png).
+![Warning](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_017.png).
 
-Jest to informacja, że kolizja wymaga zdefiniowania. Musimy teraz zaznaczyć węzeł z kolizją _**CollisionPolygon**_ i za pomocą myszy obwieść (otoczyć punktami) 
+Jest to informacja, że kolizja wymaga zdefiniowania. Musimy teraz zaznaczyć węzeł z kolizją _**CollisionPolygon**_ i za pomocą myszy obwieść (otoczyć punktami).
+
