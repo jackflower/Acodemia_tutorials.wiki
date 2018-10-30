@@ -17,5 +17,17 @@ Jeśli graficzną reprezentację obiektu (Sprite) można otoczyć (kolizją) fig
 # Budujemy scenę
 Sposób budowania i konfiguracji sceny **Kamień** przedstawiony jest w kolejnych krokach postępowania:
 
-Z menu 
+1. Z menu **Scena** wybieramy **Nowa scena**. 
+
+![Nowa scena](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_001.png)
+
+1. Pojawi się okno nowej sceny, którą będziemy tworzyli. Każda nowa scena na początku jest pusta.
+
+asa
+
+
+
+
+
+
 
