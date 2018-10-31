@@ -19,6 +19,7 @@ Zauważ, że _**Gracz**_ (scena _Player_) nie przemieszczając się koliduje z k
 
 Pobieranie
 [Stone](https://github.com/jackflower/Acodemia_tutorials/blob/master/archives/stone.zip/)
+[Stone](https://raw/githubusercontent.com)
 # cdn...
 
 
