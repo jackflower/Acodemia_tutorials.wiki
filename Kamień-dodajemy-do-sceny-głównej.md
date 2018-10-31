@@ -17,9 +17,6 @@ Zauważ, że _**Gracz**_ (scena _Player_) nie przemieszczając się koliduje z k
 
 ![Instancja](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_024.png)
 
-Pobieranie
-[Stone](https://github.com/jackflower/Acodemia_tutorials/blob/master/archives/stone.zip/)
-[Stone](https://raw/githubusercontent.com)
 # cdn...
 
 
