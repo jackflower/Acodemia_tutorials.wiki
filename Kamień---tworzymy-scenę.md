@@ -72,17 +72,24 @@ Wybieramy z menu **Scena** opcję **Zapisz scenę**.
 ![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_012.png)
 
 ## Uwaga
-Zapiszemy naszą scenę w taki sposób, aby wszystkie jej składowe znalazły się w osobny folderze, któremu nadamy nazwę _**stone**_. Dzięki temu kopiując taki folder będziemy mogli wykorzystać raz przygotowaną scenę wielokrotnie. Łatwiejsze będzie też udostępniania sceny innym Użytkownikom używającym środowiska **Godot Engine** na zajęciach w ramach projektu **Acodemia++**. [Acodemia](https://www.acodemia.pl/)
+Zapiszemy naszą scenę w taki sposób, aby wszystkie jej składowe znalazły się w osobny folderze, któremu nadamy nazwę _**stone**_. Dzięki temu kopiując taki folder będziemy mogli wykorzystać raz przygotowaną scenę wielokrotnie. Łatwiejsze będzie też udostępniania sceny innym Użytkownikom używającym środowiska **Godot Engine** na zajęciach w ramach projektu [Acodemia](https://www.acodemia.pl/).
 
-Po wybraniu opcji _**Zapisz scenę**_ należy najpierw wybrać opcję, za pomocą którego utworzymy folder. Przedstawia to poniższy zrzut ekranowy.
+Po wybraniu z menu _**Zapisz scenę**_ należy najpierw wybrać opcję, za pomocą którego utworzymy folder. Przedstawia to poniższy zrzut ekranowy.
 
 ![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_013.png)
 
-Wybieramy **Utwórz katalog** i nadajemy mu nazwę _**stone**_ i zatwierdzamy przyciskiem _**OK**_.
+Wybieramy **Utwórz katalog**, nadajemy mu nazwę _**stone**_ i zatwierdzamy przyciskiem _**OK**_.
 
 ![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_014.png)
 
 Następnie zapisujemy naszą scenę. Zostawiamy nazwę taką samą na nazwa węzła głównego czyli _**Stone**_
+
+#### Wskazówka
+Warto przy projektowaniu i programowaniu ustalić zasady nazewnictwa obiektów wchodzących w skład projektu.
+Folder (katalog), w którym znajduje się
+Alabama
+
+
 
 
 
