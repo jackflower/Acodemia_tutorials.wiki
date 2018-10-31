@@ -15,7 +15,7 @@ Warto na tym etapie projektu zaznaczyć, że projektant gry - programista, sam d
 
 Im jest ich więcej tym kolizja jest dokładniejsza. Należy jednak pamiętać, że ich ilość to w konsekwencji więcej operacji, którą wykonuje procesor.
 
-Jeśli graficzną reprezentację sceny - _**Sprite**-, można otoczyć figurą zdefiniowaną w środowisku **Godot Engine** (okrąg, prostokąt, inne) - warto to zastosować. Idea doboru kolizji to cel jaki chcemy osiągnąć. Pamiętaj, że dokładność to koszt operacji arytmetycznych komputera, na którym będzie uruchamiana nasza gra. Jeśli tworzymy grę, która docelowo może być uruchomiana na urządzeniach mobilnych (telefony, tablety) - grafika, kolizje oraz pozostałe składowe programu muszą być prawidłowo zbilansowane.
+Jeśli graficzną reprezentację sceny - _**Sprite**_, można otoczyć figurą zdefiniowaną w środowisku **Godot Engine** (okrąg, prostokąt, inne) - warto to zastosować. Idea doboru kolizji to cel jaki chcemy osiągnąć. Pamiętaj, że dokładność to koszt operacji arytmetycznych komputera, na którym będzie uruchamiana nasza gra. Jeśli tworzymy grę, która docelowo może być uruchomiana na urządzeniach mobilnych (telefony, tablety) - grafika, kolizje oraz pozostałe składowe programu muszą być prawidłowo zbilansowane.
 
 # Budujemy scenę
 Sposób budowania i konfiguracji sceny **Kamień** przedstawiony jest w kolejnych krokach:
@@ -36,13 +36,13 @@ Sposób budowania i konfiguracji sceny **Kamień** przedstawiony jest w kolejnyc
 
 ![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_004.png)
 
-5. Zaznaczmy węzeł StaticBody2D i wybieramy _**Utwórz**_. Do sceny, do węzła głównego został dodany węzeł typu **StaticBody2D**.
+5. Zaznaczmy węzeł _**StaticBody2D**_ i wybieramy _**Utwórz**_. Do sceny, do węzła głównego został dodany węzeł typu _**StaticBody2D**_.
 
 6. Nasza scena posiada węzeł główny (_**StaticBody2D**_).
 
 ![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_005.png)
 
-7. Dodamy do węzła głównego sceny węzeł potomny typu **Sprite**. Wybieramy ikonę **+**.
+7. Dodamy do węzła głównego sceny węzeł potomny typu _**Sprite**_. Wybieramy ikonę **+**.
 
 ![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_006.png)
 
@@ -62,7 +62,7 @@ Sposób budowania i konfiguracji sceny **Kamień** przedstawiony jest w kolejnyc
 
 ![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_010.png)
 
-12. Zmienimy teraz nazwę dla węzła głównego na bardziej intuicyjną. Należy wskazać węzeł _**StaticBody2D**_, kliknąć dwa razy na jej nazwie i wpisać nową nazwę _**Stone**_.
+12. Zmienimy teraz nazwę dla węzła głównego na bardziej intuicyjną. Należy wskazać węzeł _**StaticBody2D**_, kliknąć dwa razy na jej nazwie i wpisać nową nazwę - **Stone**.
 
 ![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_011.png)
 
@@ -72,7 +72,7 @@ Wybieramy z menu **Scena** opcję **Zapisz scenę**.
 ![Wybrany węzeł](https://github.com/jackflower/Acodemia_tutorials/blob/master/stones/graphisc_012.png)
 
 ## Uwaga
-Zapiszemy naszą scenę w taki sposób, aby wszystkie jej składowe znalazły się w osobny folderze, któremu nadamy nazwę _**stone**_. Dzięki temu kopiując taki folder będziemy mogli wykorzystać raz przygotowaną scenę wielokrotnie. Łatwiejsze będzie też udostępniania sceny innym Użytkownikom używającym środowiska **Godot Engine** na zajęciach w ramach projektu [Acodemia](https://www.acodemia.pl/).
+Zapiszemy naszą scenę w taki sposób, aby wszystkie jej składowe znalazły się w osobny folderze, któremu nadamy nazwę _**stone**_. Dzięki temu kopiując taki folder będziemy mogli wykorzystać raz przygotowaną scenę wielokrotnie. Łatwiejsze będzie też udostępniania sceny innym Użytkownikom środowiska **Godot Engine** na zajęciach w ramach projektu [Acodemia](https://www.acodemia.pl/).
 
 Po wybraniu z menu _**Zapisz scenę**_ należy najpierw wybrać opcję, za pomocą którego utworzymy folder. Przedstawia to poniższy zrzut ekranowy.
 
