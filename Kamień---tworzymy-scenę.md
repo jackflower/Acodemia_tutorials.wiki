@@ -86,8 +86,9 @@ Następnie zapisujemy naszą scenę. Zostawiamy nazwę taką samą na nazwa węz
 
 #### Wskazówka
 Warto przy projektowaniu i programowaniu ustalić zasady nazewnictwa obiektów wchodzących w skład projektu.
-Folder (katalog), w którym znajduje się
-Alabama
+Folder (katalog) nosi nazwę _**stone**_, Scena nazywa się _**Stone**_, a plik z grafiką - teksturą _**stone.png**_.
+
+
 
 
 
