@@ -12,4 +12,8 @@ oraz zrzut ekranowy, na którym jest zobrazowana struktura sceny.
 Zapisz scenę wfolderze, w którym znajdują się pliki w formacie PNG z poszczególnymi klatkami animacji. Zatwierdź nazwę - _**Skeleton.tscn**_
 
 Zajmiemy się teraz konfiguracją węzła **AnimatedSprite**.
-Zaznaczamy ten węzeł sceny i w _Inspektorze_ odnosimy się z 
+Zaznaczamy ten węzeł sceny i w _Inspektorze_ zaznaczamy opcję _Frames_.
+
+![Skeleton - inspektor](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_02.png)
+
+Alabama
