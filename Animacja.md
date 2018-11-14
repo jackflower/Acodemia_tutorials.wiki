@@ -5,7 +5,9 @@
 
 Animacji to technika filmowa polegająca na ożywianiu statycznych obrazów. W grach komputerowych animację stosuje się od bardzo dawna. Dzięki temu, świat gier komputerowych jest barwny, ciekawy, przypominający otaczający nas świat, lub kreujący inne, magiczne światy.
 
-W tym opracowaniu zajmiemy się utworzeniem sceny, która będzie reprezentować szkielet. Aby uatrakcyjnić projektowaną scenę, pośród kości szkieletu umieścimy "mrugające" oczka duszka. Dzięki temu, umieszczając szkielety na scenie głównej, ożywimy naszą grę, nadamy jej pożądany charakter, klimat. Wszystkie te zabiegi, pozornie drobne, decydują, że Gra będzie atrakcyjna, ze smakiem i klimatem.
+W tym opracowaniu zajmiemy się utworzeniem sceny, która będzie reprezentować szkielet.
+
+Aby uatrakcyjnić projektowaną scenę, pośród kości szkieletu umieścimy "mrugające" oczka duszka. Dzięki temu, umieszczając szkielety na scenie głównej, ożywimy naszą grę, nadamy jej pożądany charakter, klimat. Wszystkie te zabiegi, pozornie drobne, decydują, że Gra będzie atrakcyjna, ze smakiem i klimatem.
 
 Projektując grę, jej sceny, możemy tworzyć animacje, które odwzorowują drzewa - animacja gdy wieje wieje wiatr. Źródła, z których bije woda - animacja oraz wiele, wiele innych rozwiązań. Wyobraźnia zawsze podpowie nam coś ciekawego.
 
