@@ -3,6 +3,3 @@
 1. [Konfiguracja sceny](https://github.com/jackflower/Acodemia_tutorials/wiki/Konfiguracja-sceny)
 1. [Kolizja](https://github.com/jackflower/Acodemia_tutorials/wiki/Tworzymy-kolizj%C4%99)
 1. [Eliksiry na scenie głównej](https://github.com/jackflower/Acodemia_tutorials/wiki/Eliksiry-na-scenie-g%C5%82%C3%B3wnej)
-
-
-1. [Dokumentacja](https://jackflower.github.io/Acodemia/index.html)
