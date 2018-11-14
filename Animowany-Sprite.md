@@ -1,3 +1,5 @@
+# Konfiguracja komponentu AnimatedSprite
+
 Wybierz z menu utworzenie nowej sceny. Dodaj do sceny jej składowe. Jej strukturę odwzorowuje poniższy zapis:
 
 * StaticBody2D (named Skeleton)
