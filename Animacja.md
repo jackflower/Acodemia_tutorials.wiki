@@ -34,20 +34,3 @@ Pamiętaj, aby umieścić w folderze _**Skeleton**_ osiem plików w formacie PNG
 ![warrior_skeleton_07.png](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/warrior_skeleton_07.png) _warrior_skeleton_07.png_
 
 ![warrior_skeleton_08.png](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/warrior_skeleton_08.png) _warrior_skeleton_08.png_
-
-
-
-
-
-Wybierz z menu utworzenie nowej sceny. Dodaj do sceny jej składowe. Jej strukturę odwzorowuje poniższy zapis:
-
-* StaticBody2D (named Skeleton)
-   * AnimatedSprite
-   * CollisionPolygon2D
-
-Poniżej zrzut ekranowy, na którym jest struktura sceny.
-
-![Skeleton - scena](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_01.png)
-
-
-Zapisujemy scenę do fo
