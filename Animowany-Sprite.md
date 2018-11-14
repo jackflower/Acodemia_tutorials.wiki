@@ -20,7 +20,7 @@ Gdy ponownie wskażemy w _Inspektorze_ tę opcję
 
 ![Skeleton - inspektor](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_03.png)
 
-pojawi się panel zarządzania animacją dla węzła _**AnimatedSprite**_.
+pojawi się panel zarządzania animacją dla węzła _**AnimatedSprite**_ - _SpriteFrames_.
 
 ![Skeleton - inspektor](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_04.png)
 
