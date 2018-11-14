@@ -6,4 +6,14 @@ Aby uruchomić animację wystarczy wskazać węzeł sceny _**AnimatedSprite**_, 
 
 Poniżej fragment okna edycji sceny **Skeleton**.
 
+![Skeleton - scena](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_09.png)
+
+Pozostała nam jeszcze kolizja. Tworzenie kolizji było omawiane już w poprzednich opracowaniach. Dla naszej sceny, kolizja może być ustalona jak pokazuje poniższy zrzut ekranowy.
+
+![Skeleton - kolizja](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_10.png)
+
+Tak przygotowaną, działającą scenę _**Skeleton**_ można wielokrotnie umieszczą na innych scenach.
+
+> Gracz jak najprędzej chciał opuścić mroczą krainę. Mrugające "oczka" duchów, pośród kości poległych wojowników, wyznaczały drogę na północ. Ponoć na północy był portal, który prowadził do nowej krainy...
+
 
