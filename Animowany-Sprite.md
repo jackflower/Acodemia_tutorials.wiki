@@ -4,9 +4,12 @@ Wybierz z menu utworzenie nowej sceny. Dodaj do sceny jej składowe. Jej struktu
    * AnimatedSprite
    * CollisionPolygon2D
 
-Poniżej zrzut ekranowy, na którym jest struktura sceny.
+oraz zrzut ekranowy, na którym jest zobrazowana struktura sceny.
 
 ![Skeleton - scena](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_01.png)
 
 
-Zapisujemy scenę do fo
+Zapisz scenę wfolderze, w którym znajdują się pliki w formacie PNG z poszczególnymi klatkami animacji. Zatwierdź nazwę - _**Skeleton.tscn**_
+
+Zajmiemy się teraz konfiguracją węzła **AnimatedSprite**.
+Zaznaczamy ten węzeł sceny i w _Inspektorze_ odnosimy się z 
