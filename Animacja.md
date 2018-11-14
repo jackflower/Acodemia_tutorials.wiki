@@ -7,11 +7,20 @@ Animacji to technika filmowa polegająca na ożywianiu statycznych obrazów. W g
 
 W tym opracowaniu zajmiemy się utworzeniem sceny, która będzie reprezentować szkielet.
 
+![Animowany szkielet](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/warrior_skeleton_01.png)
+
 Aby uatrakcyjnić projektowaną scenę, pośród kości szkieletu umieścimy "mrugające" oczka duszka. Dzięki temu, umieszczając szkielety na scenie głównej, ożywimy naszą grę, nadamy jej pożądany charakter, klimat. Wszystkie te zabiegi, pozornie drobne, decydują, że Gra będzie atrakcyjna, ze smakiem i klimatem.
 
 Projektując grę, jej sceny, możemy tworzyć animacje, które odwzorowują drzewa - animacja gdy wieje wieje wiatr. Źródła, z których bije woda - animacja oraz wiele, wiele innych rozwiązań. Wyobraźnia zawsze podpowie nam coś ciekawego.
 
-Po raz pierwszy wykorzystamy w tej scenie animację. Godot Engine udostępnia wiele rozwiązań, które bazują na animacji. Gry komputerowe 
+Po raz pierwszy wykorzystamy w tej scenie animację. Godot Engine udostępnia wiele rozwiązań, które bazują na animacji. Jako pierwszy sposób, wykorzystamy gotowy komponent (węzeł) - **AnimatedSprite**. 
+
+Wybierz z menu utworzenie nowej sceny. Dodaj do sceny jej składowe. Jej strukturę odwzorowuje poniższy zapis:
+
+* StaticBody2D (named Skeleton)
+   * AnimatedSprite
+   * CollisionPolygon2D
+
+Poniżej zrzut ekranowy, na którym jest nasza scena
 
 
-Gry komputerowe...
