@@ -9,3 +9,4 @@ Dodamy teraz do naszego kontenera klatki animacji. Wskazujemy w panelu zarządza
  
 ![Skeleton - animacja](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_06.png)
 
+
