@@ -13,7 +13,9 @@ Aby uatrakcyjnić projektowaną scenę, pośród kości szkieletu umieścimy "mr
 
 Projektując grę, jej sceny, możemy tworzyć animacje, które odwzorowują drzewa - animacja gdy wieje wieje wiatr. Źródła, z których bije woda - animacja oraz wiele, wiele innych rozwiązań. Wyobraźnia zawsze podpowie nam coś ciekawego.
 
-Po raz pierwszy wykorzystamy w tej scenie animację. Godot Engine udostępnia wiele rozwiązań, które bazują na animacji. Jako pierwszy sposób, wykorzystamy gotowy komponent (węzeł) - **AnimatedSprite**. 
+Po raz pierwszy wykorzystamy w tej scenie animację. Godot Engine udostępnia wiele rozwiązań, które bazują na animacji. Jako pierwszy sposób, wykorzystamy gotowy komponent (węzeł) - **AnimatedSprite**.
+
+wcześniej,,,grafika z klatkami animacji...
 
 Wybierz z menu utworzenie nowej sceny. Dodaj do sceny jej składowe. Jej strukturę odwzorowuje poniższy zapis:
 
@@ -21,6 +23,9 @@ Wybierz z menu utworzenie nowej sceny. Dodaj do sceny jej składowe. Jej struktu
    * AnimatedSprite
    * CollisionPolygon2D
 
-Poniżej zrzut ekranowy, na którym jest nasza scena
+Poniżej zrzut ekranowy, na którym jest struktura sceny.
+
+![Skeleton - scena](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_01.png)
 
 
+Zapisujemy scenę do fod
