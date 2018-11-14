@@ -1,9 +1,15 @@
 # Animacja
 
-"Bohater błądził po krainie"
 
+>####  „Bohater błądził po krainie okrytej mrokiem. Głód i zmęczenie powodowały, że jego podświadomość pełna była pełna czarnych myśli. Widoczne wokół szkielety świadczyły, że wokół kryło się niebezpieczeństwo. Pod kośćmi szkieletów, dało się zauważyć groźnie mrugające oczy. Pewnie duchy poległych w tej mrocznej krainie, dają znać Bohaterowi, że znalazł się w niebezpieczeństwie…”
 
-W tym opracowaniu zajmiemy się utworzeniem sceny, które będzie reprezentować szkielet. Po raz pierwszy wykorzystamy w tej scenie animację. Godot Engine udostępnia wiele rozwiązań, które bazują na animacji.
+Animacji to technika filmowa polegająca na ożywianiu statycznych obrazów. W grach komputerowych animację stosuje się od bardzo dawna. Dzięki temu, świat gier komputerowych jest barwny, ciekawy, przypominający otaczający nas świat, lub kreujący inne, magiczne światy.
+
+W tym opracowaniu zajmiemy się utworzeniem sceny, która będzie reprezentować szkielet. Aby uatrakcyjnić projektowaną scenę, pośród kości szkieletu umieścimy "mrugające" oczka duszka. Dzięki temu, umieszczając szkielety na scenie głównej, ożywimy naszą grę, nadamy jej pożądany charakter, klimat. Wszystkie te zabiegi, pozornie drobne, decydują, że Gra będzie atrakcyjna, ze smakiem i klimatem.
+
+Projektując grę, jej sceny, możemy tworzyć animacje, które odwzorowują drzewa - animacja gdy wieje wieje wiatr. Źródła, z których bije woda - animacja oraz wiele, wiele innych rozwiązań. Wyobraźnia zawsze podpowie nam coś ciekawego.
+
+Po raz pierwszy wykorzystamy w tej scenie animację. Godot Engine udostępnia wiele rozwiązań, które bazują na animacji. Gry komputerowe 
 
 
 Gry komputerowe...
