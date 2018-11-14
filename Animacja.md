@@ -15,7 +15,9 @@ Projektując grę, jej sceny, możemy tworzyć animacje, które odwzorowują drz
 
 Po raz pierwszy wykorzystamy w tej scenie animację. Godot Engine udostępnia wiele rozwiązań, które bazują na animacji. Jako pierwszy sposób, wykorzystamy gotowy komponent (węzeł), jaki dostarcza nam _**Godot Engine**_ - **AnimatedSprite**.
 
-Wcześniej,przed utworzeniem sceny utwórz w swoim projekcie folder i nadaj mu nazwę Skeleton. Następnie umieść w nim grafikę, którą
+Wcześniej,przed utworzeniem sceny utwórz w swoim projekcie folder i nadaj mu nazwę _**Skeleton**_. Następnie umieść w nim grafikę - osiem plików graficznych w formacie PNG, które możesz pobrać z serwera na zajęciach projektu Acodemia, lub z tego repozytorium pod poniższym linkiem 
+
+
 Wybierz z menu utworzenie nowej sceny. Dodaj do sceny jej składowe. Jej strukturę odwzorowuje poniższy zapis:
 
 * StaticBody2D (named Skeleton)
