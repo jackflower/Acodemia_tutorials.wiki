@@ -1,0 +1,1 @@
+Dodajemy klatki animacji
