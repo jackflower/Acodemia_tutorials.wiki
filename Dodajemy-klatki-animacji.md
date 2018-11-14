@@ -16,6 +16,10 @@ W bardzo prosty sposób możemy ułatwić i uprościć sobie pracę, poprzez zaz
 
 ![Skeleton - pliki](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_07.png)
 
-W panelu do zarządzania animacją dla węzła _**AnimatedSprite**_, pojawią się klatki animacji. Zwróć uwagę, że ich numeracja rozpoczyna się oz zera! Czyli nasza animacja składa się z ośmiu klatek. Można zmienić prędkość odtwarzania animacji _Prędkość (FPS)_ (czyli ilość klatek na sekundę). Można ustawić tryb odtwarzania - _Pętla_. W naszym przypadku ma wartość _ON_, czyli animacja po odegraniu ostatniej klatki (siódmej), odtwarza się od początku - czyli klatki zerowej.
-Zapisz scenę.
+W panelu do zarządzania animacją dla węzła _**AnimatedSprite**_, pojawią się klatki animacji. Zwróć uwagę, że ich numeracja rozpoczyna się oz zera! Czyli nasza animacja składa się z ośmiu klatek. Można zmienić prędkość odtwarzania animacji _Prędkość (FPS)_ (czyli ilość klatek na sekundę). Można ustawić tryb odtwarzania - _Pętla_. W naszym przypadku ma wartość _ON_, czyli animacja po odegraniu ostatniej klatki (siódmej), odtwarza się od początku - czyli klatki zerowej. Zarządzanie tym panelem jest bardzo proste i intuicyjne. Można zmieniać kolejność klatek, powielać je, dodawać nowe. Można definiować całe nowe animacje i zarządzać nimi. Przy odrobinie chęci bardzo szybko opanujesz konfigurację tego komponentu.
+
+
+![Skeleton - pliki](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_08.png)
+
+##### Zapisz scenę.
 
