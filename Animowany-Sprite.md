@@ -18,8 +18,11 @@ Zaznaczamy ten węzeł sceny i w _Inspektorze_ dla opcji _Frames_ wybieramy _Now
 
 Gdy ponownie wskażemy w _Inspektorze_ tę opcję
 
-rys 3
+![Skeleton - inspektor](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_03.png)
 
-pojawi się okno zarządzania
- rys 4
+pojawi się panel zarządzania animacją dla węzła _**AnimatedSprite**_.
+
+![Skeleton - inspektor](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_04.png)
+
+
 
