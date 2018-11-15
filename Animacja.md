@@ -14,7 +14,7 @@ Scena szkieletu będzie posiadać kolizje oraz animację "mrugających" oczu _"d
 _**Godot Engine**_ udostępnia wiele rozwiązań, które bazują na animacji. Wykorzystamy gotowy komponent (węzeł), jakim jest - **AnimatedSprite**.
 
 #### Czynności wstępne
-Przed przystąpieniem do tworzenia sceny utwórz w swoim projekcie folder i nadaj mu nazwę _**Skeleton**_. Umieść w nim grafikę - osiem plików graficznych w formacie PNG, które możesz pobrać z serwera na zajęciach projektu [Acodemia](https://www.acodemia.pl/), lub pozostając na tej stronie, zaznaczając kolejno poniższe pliki graficzne, wybrać dla każdego opcję _Zapisz obraz jako..._.
+Przed przystąpieniem do tworzenia sceny utwórz w swoim projekcie folder i nadaj mu nazwę _**skeleton**_. Umieść w nim grafikę - osiem plików graficznych w formacie PNG, które możesz pobrać z serwera na zajęciach projektu [Acodemia](https://www.acodemia.pl/), lub pozostając na tej stronie, zaznaczając kolejno poniższe pliki graficzne, wybrać dla każdego opcję _Zapisz obraz jako..._.
 
 Pamiętaj, aby umieścić w folderze _**Skeleton**_ osiem plików w formacie PNG (osiem klatek animacji).
 
