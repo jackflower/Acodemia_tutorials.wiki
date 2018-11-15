@@ -1,6 +1,6 @@
 # Dodajemy klatki animacji
 
-Najpierw zmienimy nazwę naszej animacji. W polu nazwy wpisujemy własną. W naszym przypadku jest to _skeleton_animation_.
+Najpierw zmienimy nazwę naszej animacji. W polu nazwy wpisujemy własną. W naszym przypadku jest to **skeleton_animation**.
 
 ![Skeleton - animacja](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_05.png)
 
@@ -9,7 +9,7 @@ Dodamy teraz do naszego kontenera klatki animacji. Pozostając w panelu zarządz
  
 ![Skeleton - animacja](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_06.png)
 
-Pojawi się okno. Przechodzimy do lokalizacji, w której znajdują się pliki - klatki animacji.
+Pojawi się okno zasobów. Przechodzimy do lokalizacji, w której znajdują się pliki - klatki animacji - folder **skeleton**.
 
 #### Uwaga
 W bardzo prosty sposób możemy ułatwić i uprościć sobie pracę, poprzez zaznaczenie za jednym zamachem wszystkich plików - klatek animacji, których nazwy sortują je w pożądanej kolejności odtwarzania animacji. Wystarczy trzymać przycisk _shift_, zaznaczyć wszystkie pliki i wcisnąć _Enter_.
