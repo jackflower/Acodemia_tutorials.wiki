@@ -25,5 +25,5 @@ Zarządzanie tym panelem jest bardzo proste i intuicyjne. Można zmieniać kolej
 
 ![Skeleton - pliki](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_08.png)
 
-##### Zapisz scenę.
+#### Zapisz scenę.
 
