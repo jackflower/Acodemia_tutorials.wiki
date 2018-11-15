@@ -27,3 +27,5 @@ Zarządzanie tym panelem jest bardzo proste i intuicyjne. Można zmieniać kolej
 
 #### Zapisz scenę.
 
+[dalej >>> Uruchomienie animacji](https://github.com/jackflower/Acodemia_tutorials/wiki/Uruchomienie-animacji)
+
