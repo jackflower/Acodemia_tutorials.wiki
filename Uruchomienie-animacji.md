@@ -1,8 +1,8 @@
 # Uruchomienie animacji
 
-Aby uruchomić animację wystarczy wskazać węzeł sceny _**AnimatedSprite**_, a następnie w _Inspektorze_ włączyć opcję _Playing_. Efekt animacji można zobaczyć w oknie edycji sceny. Wśród kości szkieletu "mrugają" do nas oczka duszka. Nie powiedzieliś
+Aby uruchomić animację wystarczy wskazać węzeł sceny **AnimatedSprite**, a następnie w **Inspektorze** włączyć opcję **Playing**. Efekt animacji można zobaczyć w oknie edycji sceny. Wśród kości szkieletu "mrugają" do nas oczka duszka. 
 
-> ...Gracz spojrzał jeszcze raz w kierunku mrugających oczu pośród kości szkieletu. Gdy zrozumiał, że to tylko animacja, a on sam jest Graczem, Projektantem i Programistą w jednej osobie - jego dusza zaznała ukojenia...
+> ...Gracz spojrzał jeszcze raz w kierunku mrugających oczu pośród kości szkieletu. Gdy zrozumiał, że to tylko animacja, a on sam jest Graczem, Projektantem i Programistą - jego dusza zaznała ukojenia...
 
 Poniżej fragment okna edycji sceny **Skeleton**.
 
@@ -14,6 +14,5 @@ Pozostała nam jeszcze kolizja. Tworzenie kolizji było omawiane już w poprzedn
 
 Tak przygotowaną, działającą scenę _**Skeleton**_ można wielokrotnie umieszczą na innych scenach.
 
-> Gracz jak najprędzej chciał opuścić mroczą krainę. Mrugające "oczka" duchów, pośród kości poległych wojowników, wyznaczały drogę na północ. Ponoć na północy był portal, który prowadził do nowej krainy...
-
+> Gracz jak najprędzej chciał opuścić mroczą krainę. Mrugające "oczka" duchów, pośród kości poległych wojowników, wyznaczały drogę na północ. Podobno na północy był portal, który prowadził do nowej krainy...
 
