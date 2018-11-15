@@ -3,7 +3,7 @@
 
 >####  „Bohater błądził po krainie okrytej mrokiem. Głód i zmęczenie powodowały, że jego świadomość pełna była pełna czarnych myśli. Widoczne wokół szkielety świadczyły, że wszędzie kryło się niebezpieczeństwo. Pod kośćmi szkieletów, dało się zauważyć groźnie mrugające oczy. To duchy poległych w tej mrocznej krainie, niemi świadkowie minionych czasów, dają znać o sobie …”
 
-Animacji to technika filmowa polegająca na ożywianiu statycznych obrazów. Animację W grach komputerowych stosuje się od bardzo dawna. Dzięki temu, świat gier komputerowych jest barwny, ciekawy, przypominający otaczający nas świat. Czasami bardzo realistyczny, czasami magiczny.
+Animacji to technika polegająca na ożywianiu statycznych obrazów. Animację W grach komputerowych stosuje się od bardzo dawna. Dzięki temu, świat gier komputerowych jest barwny, ciekawy, przypominający otaczający nas świat. Czasami bardzo realistyczny, czasami magiczny.
 
 Utworzymy scenę, która będzie reprezentowała szkielet. Urozmaicimy ją prostą animacją.
 
@@ -14,7 +14,7 @@ Scena szkieletu będzie posiadać kolizje oraz animację "mrugających" oczu _"d
 _**Godot Engine**_ udostępnia wiele rozwiązań, które bazują na animacji. Wykorzystamy gotowy komponent (węzeł), jakim jest - **AnimatedSprite**.
 
 #### Czynności wstępne
-Przed przystąpieniem do tworzenia sceny utwórz w swoim projekcie folder i nadaj mu nazwę _**Skeleton**_. Następnie umieść w nim grafikę - osiem plików graficznych w formacie PNG, które możesz pobrać z serwera na zajęciach projektu [Acodemia](https://www.acodemia.pl/), lub pozostając na tej stronie, zaznaczając kolejno poniższe pliki graficzne, wybrać opcję _Zapisz obraz jako..._.
+Przed przystąpieniem do tworzenia sceny utwórz w swoim projekcie folder i nadaj mu nazwę _**Skeleton**_. Umieść w nim grafikę - osiem plików graficznych w formacie PNG, które możesz pobrać z serwera na zajęciach projektu [Acodemia](https://www.acodemia.pl/), lub pozostając na tej stronie, zaznaczając kolejno poniższe pliki graficzne, wybrać dla każdego opcję _Zapisz obraz jako..._.
 
 Pamiętaj, aby umieścić w folderze _**Skeleton**_ osiem plików w formacie PNG (osiem klatek animacji).
 
