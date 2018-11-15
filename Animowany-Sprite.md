@@ -25,3 +25,5 @@ Gdy ponownie wskażemy w _Inspektorze_ opcję _**Frames**_
 pojawi się panel zarządzania animacją dla węzła _**AnimatedSprite**_ - _SpriteFrames_.
 
 ![Skeleton - animacja](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/skeleton_graphics_04.png)
+
+[dalej >>> Dodajemy klatki animacji](https://github.com/jackflower/Acodemia_tutorials/wiki/Animacja-%E2%80%90-dodajemy-klatki-animacji)
