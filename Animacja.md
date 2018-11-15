@@ -1,18 +1,17 @@
 # Animacja
 
 
->####  „Bohater błądził po krainie okrytej mrokiem. Głód i zmęczenie powodowały, że jego podświadomość pełna była pełna czarnych myśli. Widoczne wokół szkielety świadczyły, że wokół kryło się niebezpieczeństwo. Pod kośćmi szkieletów, dało się zauważyć groźnie mrugające oczy. Pewnie duchy poległych w tej mrocznej krainie, dają znać Bohaterowi, że znalazł się w niebezpieczeństwie…”
+>####  „Bohater błądził po krainie okrytej mrokiem. Głód i zmęczenie powodowały, że jego świadomość pełna była pełna czarnych myśli. Widoczne wokół szkielety świadczyły, że wszędzie kryło się niebezpieczeństwo. Pod kośćmi szkieletów, dało się zauważyć groźnie mrugające oczy. To duchy poległych w tej mrocznej krainie, niemi świadkowie minionych czasów, dają znać o sobie …”
 
-Animacji to technika filmowa polegająca na ożywianiu statycznych obrazów. W grach komputerowych animację stosuje się od bardzo dawna. Dzięki temu, świat gier komputerowych jest barwny, ciekawy, przypominający otaczający nas świat, lub kreujący inne, magiczne światy.
+Animacji to technika filmowa polegająca na ożywianiu statycznych obrazów. Animację W grach komputerowych stosuje się od bardzo dawna. Dzięki temu, świat gier komputerowych jest barwny, ciekawy, przypominający otaczający nas świat. Czasami bardzo realistyczny, czasami magiczny.
 
-W tym opracowaniu zajmiemy się utworzeniem sceny, która będzie reprezentować szkielet. Urozmaicimy scenę dodając prostą animację.
+Utworzymy scenę, która będzie reprezentowała szkielet. Urozmaicimy ją prostą animacją.
 
 ![Animowany szkielet](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/warrior_skeleton_01.png)
 
-Pośród kości szkieletu umieścimy "mrugające" oczka duszka. Dzięki temu, ożywimy naszą grę. Nadamy jej pożądany charakter. Scena ma być ciemna, mroczna, wzbudzać grozę, napięcie. Wszystkie te zabiegi, pozornie drobne, decydują, że Gra będzie atrakcyjna, ze smakiem i klimatem.
-Korony drzew mogą się poruszać, dzięki czemu mamy wrażenie, że wiele wiatr. Animacja strumienia wody w źródełku powoduje, że Gracz chce napić się wody. Wyobraźnia jest nieograniczona.
+Scena szkieletu będzie posiadać kolizje oraz animację "mrugających" oczu _"ducha"_. Animacja ożywi naszą grę. Nada jej pożądany charakter. Spowoduje to, że Gra będzie atrakcyjna, będzie z klimatem.
 
-_**Godot Engine**_ udostępnia wiele rozwiązań, które bazują na animacji. Jako pierwszy sposób, wykorzystamy gotowy komponent (węzeł), jaki dostarcza nam środowisko - **AnimatedSprite**.
+_**Godot Engine**_ udostępnia wiele rozwiązań, które bazują na animacji. Wykorzystamy gotowy komponent (węzeł), jakim jest - **AnimatedSprite**.
 
 ### Uwaga
 Wcześniej, przed utworzeniem sceny utwórz w swoim projekcie folder i nadaj mu nazwę _**Skeleton**_. Następnie umieść w nim grafikę - osiem plików graficznych w formacie PNG, które możesz pobrać z serwera na zajęciach projektu [Acodemia](https://www.acodemia.pl/), jak to widać pod poniższym linkiem [Szkielet - atlas tekstur](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/warrior_skeleton_atlas.png).
