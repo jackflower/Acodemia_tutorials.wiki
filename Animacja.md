@@ -35,4 +35,4 @@ Pamiętaj, aby umieścić w folderze _**Skeleton**_ osiem plików w formacie PNG
 
 ![warrior_skeleton_08.png](https://github.com/jackflower/Acodemia_tutorials/blob/master/skeleton/warrior_skeleton_08.png) _warrior_skeleton_08.png_
 
-[Animowany Sprite](https://github.com/jackflower/Acodemia_tutorials/wiki/Animowany-Sprite)
+[dalej >>> Animowany Sprite](https://github.com/jackflower/Acodemia_tutorials/wiki/Animowany-Sprite)
